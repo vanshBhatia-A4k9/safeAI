@@ -1,0 +1,14 @@
+{
+  "name": "safeai-take-home",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": ["web"],
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "dev": "concurrently --kill-others --names api,web \"go run ./cmd/server\" \"npm run dev --workspace web\"",
+    "build": "npm run build --workspace web && go build -o bin/server ./cmd/server",
+    "start": "./bin/server",
+    "test": "go test ./... && npm run test --workspace web && npm run typecheck --workspace web"
+  },
+  "devDependencies": { "concurrently": "^9.2.1" }
+}

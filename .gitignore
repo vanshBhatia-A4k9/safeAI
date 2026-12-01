@@ -1,0 +1,14 @@
+node_modules/
+dist/
+bin/
+*.tsbuildinfo
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/
+.agents/
+.codex/
+.aws/
