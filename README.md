@@ -13,6 +13,10 @@ to focus the view. Missing observations create graph gaps rather than zeros.
 See [the API contract and data-handling decisions](docs/api.md) for endpoints,
 examples, metric definitions, and known limitations.
 
+## High level flow diagram
+
+<img width="1120" height="400" alt="image" src="https://github.com/user-attachments/assets/aca16596-f960-449b-8d44-0c71f5288047" />
+
 ## Requirements
 
 - Go 1.24+
@@ -98,3 +102,11 @@ API on the same origin. No hosting provider or deployment is configured yet.
 The supplied dataset has 241 source rows and 238 usable observations after exact
 deduplication and conflict exclusion. Missing metrics remain null; partial cost
 totals include coverage counts. Inspect `/api/data-quality` for details.
+
+
+## Screenshots
+
+<img width="1860" height="862" alt="image" src="https://github.com/user-attachments/assets/c7171703-c352-4787-ba9e-47b332a5524f" />
+<img width="1772" height="601" alt="image" src="https://github.com/user-attachments/assets/ea45c417-d059-4f72-849b-8607b38675f8" />
+<img width="1827" height="727" alt="image" src="https://github.com/user-attachments/assets/4706faea-5a4d-468d-97a5-8701e54756d6" />
+
